@@ -1,0 +1,238 @@
+---
+title: "Deliberation and Trust in Representative Politics"
+subtitle: "Field evidence from events with Members of the Bundestag"
+author: "Tim Wappenhans"
+institute: "Humboldt-Universität zu Berlin"
+date: "November 26, 2026"
+date-format: "MMMM D, YYYY"
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-number: true
+    embed-resources: true
+    transition: none
+    controls: false
+    progress: true
+    center: false
+---
+
+## Research Agenda
+
+::: {.big}
+What do citizens contribute to democratic resilience?
+:::
+
+::: {.columns}
+::: {.column width="33%"}
+::: {.box}
+[What citizens do]{.boxhead}
+
+- Protest after the January 2025 vote with the AfD [(single-authored)]{.muted}
+- The Reichsbanner in the Weimar Republic [(single-authored)]{.muted}
+- Climate protest and bystanders [(field experiment)]{.muted}
+:::
+:::
+::: {.column width="33%"}
+::: {.box}
+[Where accountability fails]{.boxhead}
+
+- Local cooperation with the AfD in East German councils
+:::
+:::
+::: {.column width="33%"}
+::: {.box}
+[What strengthens citizens]{.boxhead}
+
+- [Hallo Bundestag, deliberation with Members of the Bundestag]{.today}
+- Who attends such events [(conjoint, more than 10,000 respondents)]{.muted}
+:::
+:::
+:::
+
+::: {.notes}
+1:00. One sentence per column, then straight to the marked project. The two single-authored projects come back at the end.
+:::
+
+## Deliberation without Representatives
+
+- Citizens distrust politicians and parties more than any other part of representative politics
+- Mini-publics are a prominent response, but citizens deliberate among themselves
+- Representatives enter only afterwards, when recommendations are handed over
+
+::: {.big}
+Does deliberating with one's own representatives raise trust in representative politics?
+:::
+
+::: {.small}
+With Bernhard Clemm von Hohenberg, Felix Hartmann, and Heike Klüver.
+:::
+
+[TIM: your own contribution in one line. From the letter: coordination with the NGO and the survey provider across 17 events, from the pre-analysis plan to the logistics. Analysis?]{.todo}
+
+::: {.notes}
+1:00. Keep the literature to these three lines. This panel wants the design.
+:::
+
+## Hallo Bundestag
+
+::: {.columns}
+::: {.column width="46%"}
+![](figures/desc_events_map.png){height="540"}
+:::
+::: {.column width="54%"}
+- [17]{.num} full-day events in [6]{.num} constituencies, March 2023 to April 2024
+- Run by the non-partisan NGO *Es Geht LOS*
+- Morning: constituents deliberate in moderated small groups
+- Afternoon: up to three Members of the Bundestag from different parties join and discuss the groups' positions
+- No vote, no recommendations to a decision body
+- Pre-registered, ethics approval at HU
+:::
+:::
+
+::: {.notes}
+1:00. Stress that the representatives sit among the constituents and respond to positions the groups worked out before they arrived.
+:::
+
+## Two Random Samples from the Population Registers
+
+::: {.columns}
+::: {.column width="50%"}
+![](figures/flow_ajps.png){height="560"}
+:::
+::: {.column width="50%"}
+- **Treatment sample.** [3,358]{.num} invitations to the event, with reminder letters and doorstep visits. [412]{.num} constituents attended
+- **Control sample.** [20,950]{.num} letters that mirror the invitation but ask for a survey. [2,748]{.num} answered
+- The control survey describes the event and asks whether the respondent would attend
+- Both samples come from the same registers, at the same time, with matched letters
+:::
+:::
+
+::: {.notes}
+1:30. Walk down the left branch, then the right. The key box is "stated willing": 1,737 control respondents say they would attend.
+:::
+
+## No Intent-to-Treat Effect
+
+::: {.big}
+Invitees who did not come were never surveyed.
+:::
+
+- The estimand is the effect of participation on those who took part
+- **Between subjects (pre-registered).** Participants against control respondents who said they would attend, reweighted by entropy balancing on event, age, education, gender, household, income, employment, turnout, and political interest
+- **Within subjects.** Participants after the event against themselves before
+- The first rests on an assumption about who would attend, the second on nothing else changing in those days
+
+::: {.small}
+The between-subject comparison conditions on behavior after assignment. It is not an experimental benchmark.
+:::
+
+::: {.notes}
+1:30. Say the weak point before the panel does. Attendance is real behavior on one side and a stated intention on the other.
+:::
+
+## Effects of Participation
+
+![](figures/est_comparison.png){.center-img height="420"}
+
+- Trust in politicians, parties, and parliament rises by [0.36]{.num} SD, most for politicians ([0.45]{.num})
+- External efficacy [0.50]{.num}, internal efficacy [0.39]{.num}, participation beyond voting [0.44]{.num}
+- Conspiracy thinking falls ([−0.18]{.num}), but this result is not robust
+
+::: {.notes}
+1:30. Both estimators agree in direction for every outcome and closely in size for all but conspiracy thinking. Analytic sample: about 150 participants, about 1,060 controls.
+:::
+
+## Would the Controls Have Come?
+
+::: {.big}
+More control respondents say they would attend than invitees actually did.
+:::
+
+- If those who would not come have lower outcomes, the control mean is too low and the estimates too high
+- **Narrow the control group.** Keeping only the 30 percent who most resemble attendees leaves every result intact except conspiracy thinking
+- **Tipping point.** If half of the stated-willing controls would not attend, their outcomes would have to differ by two to three times the gap between willing and unwilling respondents to explain the effects away
+- Of 609 invitees who declined with a reason, 74 percent named practical constraints
+
+::: {.notes}
+1:15. The benchmark is the observed gap between control respondents who say yes and those who say no. Most who declined gave no reason at all, and lack of interest may be more common among them.
+:::
+
+## Survey Setting and Persistence
+
+![](figures/est_time.png){.center-img height="390"}
+
+- **A.** [110]{.num} participants answered on site, [96]{.num} at home within days. Trust rises by 0.38 on site and by [0.24]{.num} at home
+- **B.** Four months later, the gains are close to their size directly after the event
+- A follow-up after 9 to 22 months has 38 participants and cannot tell decay from persistence
+
+::: {.notes}
+2:00. The on-site gap appears on the items about politicians and their responsiveness, directly after meeting them. The agency outcomes do not depend on the moment. Possible question to Dan: is this the concrete referent his JOP paper finds missing in online surveys? That link is my reading, not a result.
+:::
+
+## What the Design Cannot Say
+
+- **Which part of the day works.** No arm deliberated without representatives, so the effect belongs to the whole format
+- At the one event where no representative came, trust rose as much as elsewhere, with 37 participants
+- **Behavior.** All outcomes are attitudes and stated intentions
+- **Conspiracy thinking.** Smaller within subjects, gone in the narrowed control group, does not survive a Holm correction
+
+::: {.notes}
+0:45. Short. The next slide turns these limits into design choices.
+:::
+
+## What I Would Do Differently
+
+[TIM: this slide should come from your experience. Candidates from the paper below, pick and reword.]{.todo}
+
+- **Survey everyone who was assigned.** Non-attenders were not surveyed, which cost the intent-to-treat effect
+- **Fix the instruments across arms before fielding.** The two surveys started with different income brackets
+- **Keep recruitment equal across arms.** Doorstep visits in the control sample stopped after the first wave for cost reasons
+- **Fix the measurement setting.** The share answering on site ranged from 10 to 93 percent across events
+- **Randomize the parts of the format.** Events with and without representatives
+
+::: {.notes}
+1:00. This is the bridge to SAFEDEM's field experiments. One sentence each, as things that happened.
+:::
+
+## Protest after the January 2025 Vote
+
+::: {.small}
+Single-authored, writing sample
+:::
+
+- In January 2025 the CDU/CSU passed a motion in the Bundestag with votes from the AfD. Protests spread across the country weeks before the election
+- Pre-registered synthetic difference-in-differences across [10,428]{.num} municipalities with and without protest
+
+| | Estimate |
+|---|---|
+| **Norm enforcement.** AfD vote share | [−0.8]{.num} points |
+| **Countermobilization.** Combined share of the parties that upheld the norm | [+2.1]{.num} points |
+| **Accountability.** CDU/CSU vote share | no loss |
+
+- Next: individual-level panel data to test why the norm-breaking party was not held accountable
+
+::: {.notes}
+1:15. Citizens enforced the norm against the radical right and mobilized, but they did not hold the mainstream party accountable. Do not go into mechanisms here. If asked: the signal came almost entirely from the other political camp.
+:::
+
+## The Reichsbanner and the Rise of the NSDAP
+
+::: {.small}
+Single-authored, in progress
+:::
+
+- The Reichsbanner Schwarz-Rot-Gold was a mass organization in defense of the Weimar Republic
+- Local events coded from [215]{.num} issues of its weekly newspaper, 1929 to 1933, with a language model validated against hand coding
+- More than [2,500]{.num} reported marches, rallies, and branch meetings, linked to municipal election returns
+- First estimates: the NSDAP gained less between 1930 and 1933 where the Reichsbanner was active, and standing local organization mattered more than street events
+
+::: {.box}
+The three projects ask what citizens do for democracy and what strengthens them. SAFEDEM observes this directly, in everyday encounters.
+:::
+
+::: {.notes}
+1:15 including the close. State the Weimar result as a direction, the estimates are from development data.
+:::
