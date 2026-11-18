@@ -1,2 +1,5 @@
 .DS_Store
 *.webloc
+slides/.quarto/
+slides/*_files/
+slides/*.html

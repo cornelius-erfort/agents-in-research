@@ -1,0 +1,262 @@
+---
+title: "A few prompts, a whole project"
+subtitle: "AI-supported workflows in research"
+author: "Cornelius Erfort"
+institute: "Witten/Herdecke University · WiGe Forschungs-Kolloquium"
+date: "December 1, 2026"
+date-format: "MMMM D, YYYY"
+lang: en
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    width: 1280
+    height: 720
+    margin: 0.06
+    slide-number: true
+    embed-resources: true
+    transition: none
+    controls: false
+    progress: true
+    center: false
+---
+
+## The hour
+
+[Workshop 2 · 14:30–15:30 · Room E.001]{.kicker}
+
+::: {.big}
+Five prompts take two public files to a rendered note and a repository.
+:::
+
+- [8 min]{.num} Where the work stalls, and what an agent actually does
+- [20 min]{.num} Watch one pipeline run
+- [14 min]{.num} You try a single prompt, or you steer the next one
+- [8 min]{.num} What you still judge, and one workflow to try this week
+
+::: {.small}
+The example is life expectancy and GDP per capita. Swap the files and the same hour works for a text corpus, a survey, or a folder of PDFs.
+:::
+
+::: {.notes}
+1:30. Read the big line, then the four times. Say that the finding is not the point. The chain is the point. If the room is more qualitative than the example, point at the small line.
+:::
+
+## Where does a project stall for you?
+
+[Hands. One minute. Count out loud. Do not discuss.]{.kicker}
+
+::: {.ask}
+::: {.big}
+Where does a project stall for you?
+:::
+:::
+
+- Getting and cleaning data
+- Analysis and figures
+- Writing and formatting
+- Sharing data and code
+
+::: {.small}
+"Something else" is an answer. Remember the largest group and linger there during the demo.
+:::
+
+::: {.notes}
+3:00. Read the question once, then wait. Count each hand. If two groups tie, follow the one you can show in the files. Do not explain the options.
+:::
+
+## An agent returns files
+
+- A chat window returns text you still have to place
+- An agent reads the folder, runs code, saves the files, and can check them
+- You set the question, the sources, and what "done" means
+
+::: {.box}
+Instruct, act, inspect, repeat. The product can change. The loop stays.
+:::
+
+::: {.notes}
+3:00. One sentence on each bullet. Resist a tour of model names. The next slide is the job.
+:::
+
+## One pipeline
+
+- [1 · Get]{.num} Download. Keep the raw files. Record the URL, the date, and the license
+- [2 · Merge]{.num} Match on declared keys. Print rows in, rows out, and keys that failed
+- [3 · Show]{.num} A script writes the figure and the table
+- [4 · Write]{.num} The note loads those files and renders
+- [5 · Share]{.num} Repository first. A data deposit prepared, and not yet published
+
+::: {.big}
+Every number in the note comes from code.
+:::
+
+::: {.notes}
+4:00. Walk the five beats with a finger on each. The big line is the rule you will enforce when the model types a percentage into the prose.
+:::
+
+## Several ways to run it
+
+::: {.columns}
+::: {.column width="50%"}
+::: {.box}
+[Editor]{.boxhead}
+
+Cursor, Copilot, Windsurf. The open folder is the context.
+:::
+:::
+::: {.column width="50%"}
+::: {.box}
+[Terminal]{.boxhead}
+
+Claude Code, Codex, Gemini CLI. Same prompts, less interface.
+:::
+:::
+:::
+
+::: {.columns}
+::: {.column width="50%"}
+::: {.box}
+[Chat, then you run it]{.boxhead}
+
+Any model writes the script. You run it and read the log.
+:::
+:::
+::: {.column width="50%"}
+::: {.box}
+[The script alone]{.boxhead}
+
+Once the files exist, rendering needs no model.
+:::
+:::
+:::
+
+::: {.small}
+The prompts name files and checks. They leave the product unnamed. The live run uses whichever is already on the machine.
+:::
+
+::: {.notes}
+3:00. Point at the editor box as the one you will drive, then at the other three as full alternatives. Offer the script-alone box as the exit: the agent builds the pipeline, the pipeline does not keep the agent.
+:::
+
+## The same loop, other jobs
+
+- Rebuild a figure from a published paper
+- Turn a results folder into a data note a coauthor can rerun
+- Draft a response to a reviewer with the code open beside the letter
+- Prepare the repository and the data deposit together, so the note and the files cite each other
+
+::: {.small}
+Today we run one of these, on public data, from an empty folder.
+:::
+
+::: {.notes}
+2:00. This slide exists so the example does not become the whole method. Pick one line if someone says their work looks nothing like a scatter plot. Then go to the prompts.
+:::
+
+## Five prompts
+
+- [1]{.num} Download two public CSV files. Save them under `data/raw/`. Write the source note. Stop if a download fails
+- [2]{.num} Merge on country code and year. Write the merge log. Do not impute
+- [3]{.num} For 2019, save one scatter plot and the table behind it
+- [4]{.num} Write a Quarto note that loads those files. Render HTML
+- [5]{.num} Commit, push if a repository was named, and draft the deposit. Wait
+
+::: {.small}
+Full text is in `prompts/pipeline.md`. Life expectancy and GDP per capita, from Our World in Data.
+:::
+
+::: {.notes}
+4:00. Do not read every word. Read the verb of each prompt. Say the sources out loud so the room can judge them: public, small, no account. The figure is descriptive. Say that before anyone asks about causality.
+:::
+
+## While it runs
+
+[Leave this slide up for the live run.]{.kicker}
+
+- Raw files stay untouched
+- The merge prints rows in, rows out, and five unmatched keys
+- The figure is a file, and the note embeds that file
+- You can open every number
+- Nothing is uploaded until the room has looked
+
+::: {.box}
+If it invents a column or a tidy story, stop and ask it to show the file.
+:::
+
+::: {.notes}
+20:00. Run prompts 1 to 4 from an empty folder. Narrate the log, not the model's prose. When the merge count appears, ask one person whether they believe it, and open the file. Before prompt 5, ask the room: publish, or wait? Then run the prompt, which waits. If the network fails, open the finished backup and say so.
+:::
+
+## Where should it stop and wait?
+
+[Pairs. Ninety seconds. Then two voices.]{.kicker}
+
+::: {.ask}
+::: {.big}
+Where should the agent stop and wait?
+:::
+:::
+
+- Choosing the question and the claim
+- Private or unpublished material
+- Uploading, sending, or submitting
+- A result you have not opened
+
+::: {.notes}
+4:00. Let them talk to a neighbor. Take two answers, no more. If someone says "the statistics," agree that checking the specification is their job, and that writing the table to disk can still be the agent's job.
+:::
+
+## You try one prompt
+
+::: {.columns}
+::: {.column width="33%"}
+::: {.box}
+[No laptop]{.boxhead}
+
+Watch the checks. Name one thing you would reject.
+:::
+:::
+::: {.column width="33%"}
+::: {.box}
+[Any chat]{.boxhead}
+
+Paste prompt 3. Read the code before you would run it.
+:::
+:::
+::: {.column width="33%"}
+::: {.box}
+[An agent]{.boxhead}
+
+Run prompt 4 in the practice folder. Open the HTML.
+:::
+:::
+:::
+
+::: {.big}
+Success is a file you can open.
+:::
+
+::: {.notes}
+14:00. If almost nobody has a laptop ready, skip the columns. Ask the room for one change ("restrict it to Europe", "add the year 2000") and run that as the next prompt. Walk the room only if people are actually typing. Help the person who is stuck on a login, then leave them.
+:::
+
+## What you still do
+
+- Say what the question is, and what would count as a failure
+- Open the figure, the merge log, and one surprising number
+- Decide what leaves the machine
+- Sign the work
+
+::: {.ask}
+::: {.big}
+The first thing I would hand over is ______.
+:::
+:::
+
+::: {.small}
+One sentence to your neighbor. Two of them, out loud, if we have a minute.
+:::
+
+::: {.notes}
+6:00. Four bullets, then the blank. Do not collect a list of tools. End on a workflow from their project. Stop at 15:30 even if the last sentence is unfinished. Point them at the repository for the prompts.
+:::
