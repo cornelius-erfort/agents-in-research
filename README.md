@@ -1,80 +1,103 @@
-# A few prompts, a whole project
+# AI-supported workflows in research
 
-Workshop 2 at the [WiGe Forschungs-Kolloquium](inspo/), Witten/Herdecke, 1 December 2026, 14:30–15:30, room E.001.
+Workshop 2 at the WiGe Forschungs-Kolloquium, Witten/Herdecke, 1 December 2026, 14:30–15:30, room E.001.
 
-English slides for a mixed faculty: economics, politics, sociology, and neighbors. The hour is one pipeline, run in public, then one prompt the room can touch. It is an introduction to agentic workflows, a look at several tools, and a summary of what stays with the researcher.
+English throughout. You drive. The room answers a few short questions and does not type. The hour runs in four parts: what an agent is and where it is strong, a finished paper that one prompt specified, limits and checks, and then practicalities and responsibility. The demonstration starts from the finished paper and works backwards through the flowchart: the figure and the abstract first, then the data, the bibliography and the mock review. The deposit was prepared and not submitted.
 
-The example is life expectancy and GDP per capita from Our World in Data. It is public, small, and obviously descriptive. The same five prompts fit a text corpus, a survey extract, or a folder of PDFs if you swap the sources and the question.
+A second prompt set points the same shape at life expectancy and GDP per capita. The review prompts take whatever starting list you name.
 
 ## Run of show
 
-| Min | What happens | Slide |
+| Min | What happens | Where |
 | --- | --- | --- |
-| 0–8 | Contract for the hour, hands on where projects stall, what an agent returns | The hour → An agent returns files |
-| 8–14 | The five beats, and four ways to run them | One pipeline → Several ways to run it |
-| 14–22 | Other jobs the loop covers, then the five prompts | The same loop → Five prompts |
-| 22–42 | Live run from an empty folder. The hold slide stays up | While it runs |
-| 42–46 | Pairs: where should it stop and wait? | Where should it stop |
-| 46–54 | One prompt, three doors. Or the room names a twist and you run it | You try one prompt |
-| 54–60 | What you still judge. One sentence to a neighbor | What you still do |
+| 0–3 | What an agent is. A chatbot answers and waits. An agent pursues a goal, writes the next step itself, and keeps going | What is an agent? |
+| 3–6 | The map: question to publication. The demonstration starts at the paper and works backwards | From idea to publication |
+| 6–9 | Where agents are strong and where they are not. Shen's table | What are agents good at? |
+| 9–12 | How much of the work moves to the agent, from you to Project APE | How much do you hand over? |
+| 12–14 | What you write down once: journals, figures, and what the agent must not do. The link is `SKILL.md` | Storing general preferences |
+| 14–16 | Read the example prompt: from the idea to a compiled short paper | Demonstration: Cursor |
+| 16–17 | What the agent does once that prompt is sent: literature, files, analysis, figure, then stop | After you send the prompt |
+| 17–20 | Open `examples/parties/paper.html`. Abstract, figure, Conservatives, discarded comment | Open the paper |
+| 20–24 | Inspect the download. A script makes another specification cheap to try; we did not run a sweep | Inspect the data, then try a different choice |
+| 24–27 | Scraping, when the page is the source. Where would you refuse? | When the source is a website |
+| 27–30 | The bibliography as a file. Five entries; the ParlGov one is a data citation, not an opened article | The bibliography is a file |
+| 30–34 | A mock review, two referee roles, then the reply. Two kept, two discarded, nothing submitted | A mock review, and then a reply |
+| 34–37 | Product development against research. Popescu's table, now with the demo behind it | Were agents built for research? |
+| 37–38 | Hand the same work over, and the practice at checking it goes | Using agents means less practice |
+| 38–40 | You still sign the code and the text. Open the figure, the merge log, and the claims | We need to verify code and outputs |
+| 40–44 | What can go wrong. Only the refused citation claims happened in this project; the rest are checks | What can go wrong |
+| 44–47 | Sensitive data: the agent sees mock rows, not the file. Public files in this demo | Data protection |
+| 47–49 | Four ways to run the same prompt | Several ways to run the same prompt |
+| 49–52 | Which model is enough. Cursor's plan and Anthropic's models are different bills | Which model is enough? |
+| 52–55 | Six procedures from earlier projects. The file is `.cursor/skills/research-workflow/SKILL.md` | Skills I keep |
+| 55–58 | Open: do agents make the work better, or only faster? Who checks it? | Do agents improve or harm research? |
+| 58–60 | Open: do we disclose the use, and where is the line? | Do we need to disclose the use? |
 
-Speaker notes on each slide carry the timing and the instruction.
+The references slide comes after the close. It is not timed.
+
+Speaker notes carry the timing. The click-through note names the file and the sentence for each stop.
 
 ## How the room is asked
 
-Three beats, instead of an open question period. After coffee, a mixed room either goes quiet or turns the last ten minutes into tech support.
+Three short questions. After coffee, a mixed room either goes quiet or turns the last ten minutes into tech support. Nobody needs a laptop open.
 
-1. **Hands, at the start.** "Where does a project stall for you?" Read it once, wait, count out loud. Use the largest group to decide where you linger in the demo.
-2. **Pairs, after they have seen files.** "Where should the agent stop and wait?" Ninety seconds, then two voices. This is also the moment before anything is uploaded. Ask "publish, or wait?" and then run the prompt that waits.
-3. **One sentence, at the end.** "The first thing I would hand over is ______. " Neighbor first. Two people out loud if a minute remains. Stop at 15:30.
+1. **At the mock review.** Ask whether they would have kept the discarded sentence, the one that calls the Chapel Hill vote an expert estimate. No opened page says that.
+2. **Open, on whether agents help.** "Do they make the work better, or only faster?" A few minutes. Do not answer it for them. The questions are on the slide.
+3. **Open, on disclosure.** "Do we need to disclose the use?" A few minutes. The room draws the line. The slide does not.
 
-The question is on the slide in large type so you can stand in the pause.
+## What you open
 
-If laptops are not ready, the middle block changes shape and the hour still works. Ask for one constraint ("Europe only", "add the year 2000") and run it as the next prompt. Success for the room is a file they watched you open.
+[`examples/parties/paper.html`](examples/parties/paper.html) is the demonstration. Open it in this order if you need the files behind it.
 
-## The pipeline
+1. `paper.html` — abstract, figure, result, literature, revision note
+2. `references.bib` — the five records the paper is allowed to cite
+3. `mock-review.md` — two comments kept, two discarded
+4. `output/figure.png` — the image the script wrote
+5. `data/MERGE.md` — 279 parties in, 139 in the figure, 140 left out
+6. `review/claims.csv` — claims with a locator, including the refused sentences
+7. `deposit/metadata.json` — draft. Nothing was uploaded
 
-Full prompt text: [prompts/pipeline.md](prompts/pipeline.md).
+The ParlGov election file ends on 25 June 2023. The expert survey was fielded at the end of 2024, and the Chapel Hill file records election year 2024 beside the Conservative vote of 23.7. That gap is why the two vote shares disagree. Say so when you open the Conservatives.
 
-1. **Get.** Download the two CSV files. Leave them untouched. Write the source note.
-2. **Merge.** Inner join on country code and year. Write the log, including five keys that failed.
-3. **Show.** One scatter plot for 2019, and the table behind it.
-4. **Write.** A Quarto note that loads those files. Render HTML. Numbers in the prose come from code.
-5. **Share.** README a stranger can rerun. Commit. Push only if a repository was named. Draft a data deposit and stop before publish.
+The review does not explain that gap by claiming the Chapel Hill column is an expert guess. The opened papers call vote share an auxiliary variable and point the definition at a codebook this folder did not open. The sentence that says otherwise is in `review/claims.csv`, marked refused. Ask the room whether they would have kept it.
 
-Four ways to run the same text:
+## The prompts
+
+- [prompts/paper.md](prompts/paper.md) — the one prompt behind the paper you open
+- [prompts/parties.md](prompts/parties.md) — the same job split into five prompts, if you want to show the steps
+- [prompts/indicators.md](prompts/indicators.md) — the same five beats for life expectancy and GDP per capita
+- [prompts/review.md](prompts/review.md) — the literature loop on its own. You name the starting list
+- [.cursor/skills/research-workflow/SKILL.md](.cursor/skills/research-workflow/SKILL.md) — the Cursor skill. Six procedures from earlier projects. The slide "Skills I keep" is the short version
+
+Four ways to run any of these:
 
 - An editor agent (Cursor, Copilot, Windsurf), with the folder as context
 - A terminal agent (Claude Code, Codex, Gemini CLI)
 - Any chat model, if a person runs the script and reads the log
 - The script alone, once it exists. Rendering does not need a model
 
-The live path can be whichever is already installed. The slides do not depend on one vendor.
-
-## Prepare on the day
-
-- An empty folder, the five prompts, and a network connection for the two downloads
-- A finished backup of the same run, on disk, in case the hall network fails. Open it and say so
-- The deposit prompt stops until you reply `publish`. Do not log a Dataverse session that can publish in one keystroke
-- Slides rendered on the machine you will present from
-
 ## Render the slides
 
-From this folder, with [Quarto](https://quarto.org) installed:
+From this folder, with [Quarto](https://quarto.org):
 
 ```bash
 quarto render slides/workshop.qmd
 ```
 
-Open `slides/workshop.html`. Arrow keys move. The design follows `inspo/`: left-aligned, one claim per slide, notes under each slide.
+Open `slides/workshop.html`. Arrow keys move. The design follows `inspo/`.
 
-## Still to decide
+Outside materials, and where each one is used, are in [SOURCES.md](SOURCES.md).
 
-The deck currently assumes the recommended answers. Change these and the slides should change with them.
+To rebuild the paper later, from `examples/parties/`:
 
-- You drive the full pipeline, and the room tries one prompt if laptops are ready
-- The live tool is whatever is already on your machine. The deck stays product-neutral
-- The example stays the two Our World in Data files
-- You speak English, with these slides
-- Audience input stays the three beats above
-- Before 14:30, keep both an empty folder and a finished backup
+```bash
+Rscript scripts/build.R
+quarto render paper.qmd
+```
+
+## Decisions
+
+- You drive. Discussion only, no typing
+- The demonstration is the finished paper. The indicator prompts stay as the other option. The review prompts take whatever starting list you give them
+- Spoken English, with these slides
+- The folder is finished before the day. Do not regenerate it in the room

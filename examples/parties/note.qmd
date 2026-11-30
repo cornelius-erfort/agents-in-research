@@ -1,0 +1,84 @@
+---
+title: "Where experts place parties, and how large they were"
+subtitle: "Chapel Hill Expert Survey 2024 and ParlGov election results"
+author: "Cornelius Erfort"
+date: "December 1, 2026"
+date-format: "MMMM D, YYYY"
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+    toc: false
+    max-width: 760px
+---
+
+```{r}
+#| include: false
+library(dplyr)
+library(readr)
+counts <- read_csv("output/counts.csv", show_col_types = FALSE)
+table <- read_csv("output/table.csv", show_col_types = FALSE)
+unmatched <- read_csv("output/unmatched.csv", show_col_types = FALSE)
+correlation <- cor(table$lrgen, table$vote_share)
+cons <- table %>% filter(country == "United Kingdom", party == "CONS")
+largest <- table %>% slice_max(vote_share, n = 8, with_ties = FALSE)
+```
+
+Experts placed `r counts$n_ches` European parties in the 2024 Chapel Hill Expert Survey. ParlGov records parliamentary election results. This note keeps the `r counts$n_matched` parties that have a CHES id in ParlGov, a left-right score, and a parliamentary election in 2019 or later. It leaves out `r counts$n_unmatched`.
+
+The figure is descriptive. Across these parties, expert left-right and the ParlGov vote share have a correlation of `r round(correlation, 2)`. That describes this set of parties. It is not an effect of position on votes.
+
+![Expert left-right and the latest ParlGov vote share. Labels mark parties at or above 30 percent.](output/figure.png)
+
+The two sources often name different elections. ParlGov's file ends on `r counts$latest_election`. The CHES vote column was recorded with a survey fielded at the end of 2024. For `r counts$n_vote_gap` parties the two vote shares differ by more than two points. The figure uses the ParlGov share and does not average them.
+
+The British Conservatives are one case. ParlGov has them at `r sprintf("%.1f", cons$vote_share)` percent on `r cons$election_date`. The CHES vote column has `r sprintf("%.1f", cons$ches_vote)` percent.
+
+`r counts$n_ambiguous` CHES ids match more than one ParlGov party. The script keeps the row with a vote share, then the latest election, then the higher share. The merge log in `data/MERGE.md` lists five parties that were left out, and the reason for each.
+
+```{r}
+#| echo: false
+#| message: false
+knitr::kable(
+  largest %>%
+    transmute(
+      Country = country,
+      Party = party,
+      `Left-right` = round(lrgen, 1),
+      `ParlGov vote` = vote_share,
+      Election = election_date
+    ),
+  caption = "The eight largest parties in the figure."
+)
+```
+
+```{r}
+#| include: false
+papers <- read_csv("review/papers.csv", show_col_types = FALSE)
+claims <- read_csv("review/claims.csv", show_col_types = FALSE)
+n_kept <- sum(claims$status == "opened")
+n_refused <- sum(claims$status == "refused")
+n_record <- sum(papers$opened == "record")
+raw <- read_csv("data/raw/CHES_2024_final_v2.csv", show_col_types = FALSE)
+cons_year <- raw %>%
+  filter(party == "CONS", abs(vote - cons$ches_vote) < 0.05) %>%
+  distinct(electionyear)
+refused <- claims %>% filter(status == "refused")
+```
+
+## What was opened, and what was refused
+
+The review in `review/` asks what the papers for these two files say each column measures. It was opened on the same day as the download. `r nrow(papers)` records are on the starting list. `r n_record` of them is the ParlGov release: the citation is in the folder, and no article was opened, so the review takes no claim from it. `r n_kept` claims have a place in a paper that was opened. `r n_refused` sentences were drafted and cut.
+
+The raw Chapel Hill file puts an election year next to the vote. For the Conservatives above, that year is `r cons_year$electionyear`. Jolly et al. describe vote share as an auxiliary variable added when the trend file is compiled, not as the expert placement. Rovny et al. point the remaining definitions at the codebook. That codebook is not in this folder. The two vote shares in this note are two recorded numbers. They are not a result of the review, and the correlation above does not confirm the papers that compare measures of position.
+
+```{r}
+#| echo: false
+#| message: false
+knitr::kable(
+  refused %>% transmute(Refused = claim, Why = locator),
+  caption = "Sentences kept in the file and left out of the review."
+)
+```
+
+The kept claims, the locators, and the list of what was not searched are in `review/`. Sources, the download date, and the citations are in `data/SOURCES.md`. A stranger reruns the figure with `Rscript scripts/build.R` and this file with `quarto render note.qmd`.

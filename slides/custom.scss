@@ -11,20 +11,122 @@ $presentation-h2-font-size: 1.35em;
 /*-- scss:rules --*/
 .reveal .slides section { text-align: left; }
 .reveal h2 { border-bottom: 2px solid #e2e0d8; padding-bottom: 0.25em; margin-bottom: 0.6em; }
-.reveal ul { margin-left: 0.9em; }
-.reveal li { margin: 0.28em 0; line-height: 1.3; }
+.reveal ul, .reveal ol {
+  display: block;
+  margin: 0.15em 0 0.15em 1.15em;
+  list-style-position: outside;
+}
+.reveal ul { list-style-type: disc; }
+.reveal ul ul { margin: 0.08em 0 0.12em 1.15em; list-style-type: circle; }
+.reveal li { margin: 0.22em 0; line-height: 1.28; }
 .reveal .small { font-size: 0.78em; color: #5d6570; }
 .reveal .big { font-size: 1.25em; font-weight: 600; color: #1f4e79; line-height: 1.25; }
 .reveal .muted { color: #5d6570; }
 .reveal .today { background: #e8eff6; border-left: 5px solid #1f4e79; padding: 0.1em 0.5em; }
 .reveal .box { background: #f6f5f1; border: 1px solid #e2e0d8; border-radius: 8px; padding: 0.5em 0.8em; }
+.reveal .prompt { background: #f6f5f1; border: 1px solid #e2e0d8; border-radius: 8px; padding: 0.4em 0.75em; font-size: 0.82em; line-height: 1.3; }
+.reveal .prompt p { margin: 0.3em 0; }
+.reveal .prompt ul { margin: 0.1em 0 0.1em 1.15em; }
+.reveal .prompt li { margin: 0.16em 0; font-size: 1em; line-height: 1.28; }
 .reveal .boxhead { display: block; margin: 0 0 0.3em; font-size: 0.72em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #5d6570; }
 .reveal .box ul { margin-left: 0.7em; }
-.reveal .box li { font-size: 0.8em; }
+.reveal .box li { font-size: 1em; }
 .reveal .num { font-weight: 700; color: #1f4e79; }
 .reveal .kicker { display: block; margin: 0 0 0.35em; font-size: 0.72em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #8a5a00; }
 .reveal .ask { background: #e8eff6; border-left: 5px solid #1f4e79; padding: 0.25em 0.6em; margin: 0.2em 0 0.7em; }
+.reveal .points {
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 0.45em;
+  min-height: 19em;
+  margin-top: 0.15em;
+}
+.reveal .points.cols { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+.reveal .point {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f6f5f1;
+  border-left: 6px solid #1f4e79;
+  border-radius: 8px;
+  padding: 0.45em 0.8em;
+}
+.reveal .point b { color: #1f4e79; font-weight: 600; line-height: 1.25; }
+.reveal .point span { display: block; margin-top: 0.15em; color: #1f2328; font-size: 0.86em; line-height: 1.3; }
 .reveal .todo { background: #fbefd5; border: 1px dashed #8a5a00; border-radius: 6px; padding: 0.2em 0.5em; font-size: 0.75em; color: #8a5a00; }
 .reveal .center-img { display: block; margin: 0 auto; }
-.reveal table { font-size: 0.82em; }
-.reveal .title-slide h1, .reveal #title-slide h1 { font-size: 1.7em; color: #1f4e79; }
+.reveal .loop, .reveal .vflow { margin: 0.35em 0 0.2em; }
+.reveal .loop { display: flex; align-items: center; gap: 0.35em; }
+.reveal .vflow { display: flex; flex-direction: column; align-items: flex-start; gap: 0.12em; }
+.reveal .flowstep {
+  background: #f6f5f1;
+  border: 2px solid #1f4e79;
+  border-radius: 8px;
+  padding: 0.28em 0.7em;
+  font-size: 0.72em;
+  font-weight: 600;
+  color: #1f4e79;
+  line-height: 1.25;
+}
+.reveal .vflow .flowstep { min-width: 78%; }
+.reveal .flowstep span { font-weight: 400; color: #1f2328; }
+.reveal .flowstep.stop { background: #e8eff6; }
+.reveal .flowarrow { color: #1f4e79; font-weight: 700; font-size: 0.85em; line-height: 1; }
+.reveal .flowarrow.down { padding-left: 1.4em; }
+.reveal table { font-size: 0.9em; }
+.reveal table th { color: #1f4e79; }
+.reveal table.good { font-size: 0.86em; margin-top: 0.2em; }
+.reveal table.good th { background: #e8eff6; }
+.reveal table.good td { vertical-align: top; line-height: 1.3; }
+.reveal table.good td:first-child { font-weight: 700; color: #1f2328; }
+.reveal table.good.fit { width: 100%; table-layout: fixed; }
+.reveal table.good.fit td, .reveal table.good.fit th { white-space: normal; overflow-wrap: break-word; }
+.reveal table.good td, .reveal table.good th { padding: 0.32em 0.45em; }
+.reveal .stars { letter-spacing: 0.08em; font-size: 1.15em; white-space: nowrap; }
+.reveal .stars.g { color: #1b7f4a; }
+.reveal .stars.a { color: #c47b00; }
+.reveal .stars.r { color: #b23b3b; }
+.reveal .stars .off { color: #d0cdc6; }
+.reveal .title-slide h1, .reveal #title-slide h1 { font-size: 1.7em; color: #1f4e79; line-height: 1.2; }
+
+.reveal .slides section.sec-intro,
+.reveal .slides section.sec-demo,
+.reveal .slides section.sec-discussion {
+  padding-top: 1.25em;
+}
+
+.section-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  gap: 0.7em;
+  margin: 0;
+}
+.section-progress .sp { flex: 1; min-width: 0; }
+.section-progress .sp span {
+  display: block;
+  font-size: 0.58em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #5d6570;
+  line-height: 1.1;
+}
+.section-progress .sp.on span { color: #1f4e79; }
+.section-progress .sp.done span { color: #5d6570; }
+.section-progress .sp i {
+  display: block;
+  height: 4px;
+  margin-top: 0.22em;
+  background: #d0cdc6;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.section-progress .sp b {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #1f4e79;
+}

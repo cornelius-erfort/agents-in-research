@@ -1,0 +1,12 @@
+id,paper_id,status,claim,locator
+c1,rovny2025,opened,"The 2024 survey estimates positions of party leadership for 279 parties in 31 countries, from 609 experts.","Section 1.1 of the open-access PDF"
+c2,rovny2025,opened,"EU-West and non-EU countries were fielded from 10 October to 20 November 2024. EU-East countries were fielded from 1 November to 17 December 2024.","Section 1.1 of the open-access PDF"
+c3,rovny2025,opened,"Further survey details are in the codebook, which is free with the data at chesdata.eu.","Section 1.1 of the open-access PDF"
+c4,jolly2022,opened,"The 1999–2019 trend file covers 28 EU countries and 1,196 party-year observations.","Abstract"
+c5,jolly2022,opened,"Vote share and seat share are auxiliary variables added when the trend file is compiled. They are not the expert placements.","Author manuscript, trend-file section"
+c6,hooghe2010,opened,"The 2002 and 2006 placements are compared with the Comparative Manifesto Project, the 2003 Benoit–Laver expert survey, and the 2002 Rohrschneider–Whitefield survey.","Abstract"
+c7,hooghe2010,opened,"Experts judge large parties, salient issues, extreme parties, and Western parties more reliably.","Author manuscript, reliability section"
+c8,marks2007,opened,"Expert surveys, manifestos, a European election survey, and an elite survey are compared as measures of position on European integration.","Abstract"
+c9,marks2007,opened,"Of those four, the authors call expert surveys the most accurate for that question, and they say none of the four has a monopoly of the truth.","Abstract and conclusion"
+r1,none,refused,"The Chapel Hill vote column is an expert estimate of the party's vote.","No opened page says this"
+r2,none,refused,"The correlation in the note confirms Marks, Hooghe, Steenbergen, and Bakker.","That paper compares measures of position on European integration, not left-right against vote share"

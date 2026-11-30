@@ -1,16 +1,8 @@
-# Five prompts
+# Five prompts: two indicators
 
-One pipeline. The prompts name files and checks. They do not name a product.
+The same five beats as `prompts/parties.md`, pointed at a non-political pair of files. Use this when the room wants a project that is not about parties. Life expectancy and GDP per capita, from Our World in Data. The figure is descriptive.
 
-Default example, so the hour has something to run:
-
-- Life expectancy: <https://ourworldindata.org/grapher/life-expectancy.csv>
-- GDP per capita: <https://ourworldindata.org/grapher/gdp-per-capita-worldbank.csv>
-- Question for the figure: across countries in 2019, how does GDP per capita line up with life expectancy?
-
-Swap both URLs and the question and the same five prompts fit another project. A text corpus, a survey extract, or a folder of PDFs can replace the two spreadsheets. Keep the five beats: get, merge, show, write, share.
-
-Run them in order, in an empty folder. Inspect the files after each prompt before you send the next one.
+Swap both URLs and the question and the same prompts fit a text corpus, a survey extract, or a folder of PDFs.
 
 ## 1 · Get
 
@@ -88,3 +80,5 @@ Then prepare a data deposit, without publishing it:
 
 Stop there. Do not publish, upload, or send anything until I reply "publish".
 ```
+
+To review the papers behind these indicators, use `prompts/review.md` and name the starting list yourself. The agent does not choose the field.

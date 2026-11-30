@@ -1,0 +1,140 @@
+country,party,pg_short,pg_english,lrgen,ches_vote,vote_share,vote_gap,election_date
+Austria,OVP,OVP,Austrian People's Party,7.1666665,26.3,37.5,-11.2,2019-09-29
+Austria,SPO,SPO,Social Democratic Party of Austria,3.1666667,21.1,21.2,-0.1,2019-09-29
+Austria,FPO,FPO,Freedom Party of Austria,9.333333,28.8,16.2,12.6,2019-09-29
+Austria,Grune,Gruene,The Greens -- The Green Alternative,2.6666667,8.2,13.9,-5.7,2019-09-29
+Belgium,N-VA,N-VA,New Flemish Alliance,7.5,16.71,16.03,0.68,2019-05-26
+Belgium,VB,VB,Flemish Block | Flemish Interest,9.1999998,13.77,11.95,1.82,2019-05-26
+Belgium,PS,PS,Socialist Party [Francophone],2.5555556,8.04,9.46,-1.42,2019-05-26
+Belgium,CD&V,CVP|CD&V,Flemish Christian Peoples Party | Christian Democrats & Flemish,5.6999998,7.98,8.89,-0.91,2019-05-26
+Belgium,PVDA-PTB,PA-PTB,Workers' Party of Belgium,0.80000001,9.86,8.62,1.24,2019-05-26
+Belgium,Open Vld,PVV|VLD,Party of Liberty and Progress | Flemish Liberals and Democrats,6.3333335,5.45,8.54,-3.09,2019-05-26
+Belgium,MR,MR,Reformist Movement,7.4444447,10.26,7.56,2.7,2019-05-26
+Belgium,Vooruit,SP,Socialist Party,4.3000002,8.11,6.71,1.4,2019-05-26
+Belgium,Ecolo,Ecolo,Confederated ecologists for the organisation of original struggles,2.4444444,2.93,6.14,-3.21,2019-05-26
+Belgium,Groen,AGL-Gr,Agalev -- Green,2.5,4.65,6.1,-1.45,2019-05-26
+Belgium,LE,PSC-CDH,Francophone Christian Social Party -- Humanist Democratic Centre,5.5555553,6.77,3.7,3.07,2019-05-26
+Belgium,DeFl,FDF,Francophone Democratic Front,6,1.2,2.22,-1.02,2019-05-26
+Bulgaria,GERB,GERB,Citizens for European Development of Bulgaria,6.4400001,25.52,25.39,0.13,2023-04-02
+Bulgaria,APS,DPS,Movement for Rights and Freedoms,4.8333335,7.23,13.18,-5.95,2023-04-02
+Bulgaria,BSP,KzB|DL,Coalition for Bulgaria | Democratic Left,3.6800001,7.32,10.21,-2.89,2021-11-14
+Croatia,HDZ,HDZ,Croatian Democratic Union,6.4444447,34.42,37.26,-2.84,2020-07-05
+Croatia,SDP,SPH,Social Democratic Party of Croatia,3.6666667,24.2,23.88,0.32,2020-07-05
+Croatia,SDSS,SDSS,Independent Democratic Serb Party,3.7222223,1.4,0.78,0.62,2020-07-05
+Czech Republic,ODS,ODS,Civic Democratic Party,7.125,13.31,27.79,-14.48,2021-10-09
+Czech Republic,SOCDEM,CSSD,Czech Social Democratic Party,2.7692308,4.66,4.66,0,2021-10-09
+Czech Republic,KSCM,KSCM,Communist Party of Bohemia and Moravia,1.0789474,3.61,3.61,0,2021-10-09
+Denmark,S,Sd,Social Democrats,4,27.54,27.5,0.04,2022-11-01
+Denmark,V,V,Liberal Party,6.6363635,13.31,13.3,0.01,2022-11-01
+Denmark,SF,SF,Socialist Peoples Party,2.7272727,8.29,8.3,-0.01,2022-11-01
+Denmark,LA,NLA,New-Liberal Alliance,7.818182,7.87,7.9,-0.03,2022-11-01
+Denmark,DKF,KF,Conservatives,7,5.51,5.5,0.01,2022-11-01
+Denmark,EL,En-O,Red-Green Alliance,1.2727273,5.16,5.1,0.06,2022-11-01
+Denmark,RV,RV,Danish Social Liberal Party,4.909091,3.79,3.8,-0.01,2022-11-01
+Denmark,DPP,DF,Danish Peoples Party,8,2.63,2.6,0.03,2022-11-01
+Estonia,ER,ERe,Estonian Reform Party,6.6315789,31.24,31.2,0.04,2023-03-05
+Estonia,EK,EK,Estonian Centre Party,4.1666665,15.28,15.3,-0.02,2023-03-05
+Estonia,SDE,SDE|M,Social Democratic Party | Moderates,3.2105262,9.27,9.3,-0.03,2023-03-05
+Finland,KOK,KOK,National Coalition Party,7.818182,20.8,20.8,0,2023-04-02
+Finland,PS,SP|P,Finnish Party | True Finns,8.181818,20.1,20.1,0,2023-04-02
+Finland,SDP,SSDP,Social Democratic Party of Finland,3.5454545,19.95,19.9,0.05,2023-04-02
+Finland,KESK,KESK,Centre Party,5.7272725,11.3,11.3,0,2023-04-02
+Finland,VAS,DL|VAS,Democratic Union | Left Alliance,1.5454545,7.1,7.1,0,2023-04-02
+Finland,VIHR,VIHR,Green League,3.909091,7.04,7,0.04,2023-04-02
+Finland,SFP/RKP,RKP-SFP,Swedish People's Party,6.3636365,4.3,4.3,0,2023-04-02
+Finland,KD,KD,Christian Democrats,7.5454545,4.2,4.2,0,2023-04-02
+France,RN,FN,National Rally,8.818182,37.06,18.68,18.38,2022-06-19
+France,LR,UMP|LR,Union for a Popular Movement | The Republicans,7.7272725,9.01,10.42,-1.41,2022-06-19
+Germany,SPD,SPD,Social Democratic Party of Germany,3.4736843,25.7,25.74,-0.04,2021-09-26
+Germany,CDU,CDU,Christian Democratic Union,6.5789475,18.9,18.9,0,2021-09-26
+Germany,Grunen,B90/Gru,Alliance 90 / Greens,3.0555556,14.8,14.75,0.05,2021-09-26
+Germany,FDP,FDP,Free Democratic Party,6.0555553,11.5,11.46,0.04,2021-09-26
+Germany,CSU,CSU,Christian Social Union,7.5714288,6.2,5.17,1.03,2021-09-26
+Germany,DL,PDS|Li,PDS | The Left,1.4210526,4.9,4.89,0.01,2021-09-26
+Greece,ND,ND,New Democracy,6.9000001,40.79,40.56,0.23,2023-06-25
+Greece,PASOK,PASOK,Panhellenic Socialist Movement,4.1999998,11.46,11.84,-0.38,2023-06-25
+Greece,KKE,KKE,Communist Party of Greece,0.5,7.23,7.69,-0.46,2023-06-25
+Hungary,Fidesz-KDNP,Fi+KDNP,Fidesz -- Hungarian Civic Party / Christian Democratic People's Party,8.6111107,34.33,54.13,-19.8,2022-04-03
+Ireland,FF,FF,Fianna Fail,5.3076925,21.9,22.18,-0.28,2020-02-08
+Ireland,FG,FG,Fine Gael (Familiy of the Irish),6.1538463,20.8,20.86,-0.06,2020-02-08
+Ireland,GP,Green,Green Party,3.4615386,3,7.13,-4.13,2020-02-08
+Ireland,Lab,Lab,Labour Party,3.4615386,4.7,4.38,0.32,2020-02-08
+Italy,PD,PD,Democratic Party,2.9333334,19.04,19.07,-0.03,2022-09-25
+Italy,Lega,LN,North League,8.666667,8.79,8.77,0.02,2022-09-25
+Italy,FI,FI-PdL,Go Italy -- The People of Freedom,6.7333331,8.11,8.11,0,2022-09-25
+Italy,SVP,SVP,South Tyrol Peoples Party,4.9166665,0.42,0.42,0,2022-09-25
+Latvia,V,V,Unity,5.9545455,19.16,18.97,0.19,2022-10-01
+Latvia,ZZS,LZP,Latvian Green Party,5.7727275,12.58,11.01,1.57,2022-10-01
+Latvia,NA,NA/TB/LNNK,National Alliance / For Fatherland and Freedom / LNNK,7.8421054,9.4,9.29,0.11,2022-10-01
+Latvia,Saskana,S,Harmony,3.2857144,4.86,4.81,0.05,2022-10-01
+Latvia,LKS,PCTVL,For Human Rights in a United Latvia,2.8666666,3.67,3.63,0.04,2022-10-01
+Lithuania,TS-LKD,TS-LK,Homeland Union,6.4705882,18,25.77,-7.77,2020-10-11
+Lithuania,LSDP,LSDP,Lithuanian Social Democratic Party,3.7058823,19.32,9.58,9.74,2020-10-11
+Lithuania,LS,LRLS,Liberals Movement of the Republic of Lithuania,6.5625,7.7,7.04,0.66,2020-10-11
+Lithuania,LLRA,LLRA,Election Action of Lithuania's Poles,7.0666666,3.88,4.97,-1.09,2020-10-11
+Netherlands,VVD,VVD,People's Party for Freedom and Democracy,7.6666665,15.24,21.87,-6.63,2021-03-17
+Netherlands,D66,D66,Democrats 66,4.6666665,6.29,15.02,-8.73,2021-03-17
+Netherlands,PVV,PVV,Party for Freedom,9.083333,23.49,10.79,12.7,2021-03-17
+Netherlands,CDA,CDA,Christian Democratic Appeal,5.75,3.31,9.5,-6.19,2021-03-17
+Netherlands,SP,SP,Socialist Party,1.1666666,3.15,5.98,-2.83,2021-03-17
+Netherlands,PvdA,PvdA,Labour Party,3,7.88,5.73,2.15,2021-03-17
+Netherlands,GL,GL,GreenLeft,2.5,7.88,5.16,2.72,2021-03-17
+Netherlands,PvdD,PvdD,Party for the Animals,1.5,2.25,3.84,-1.59,2021-03-17
+Netherlands,CU,CU,ChristianUnion,4.5833335,2.04,3.37,-1.33,2021-03-17
+Norway,Ap,DNA,Norwegian Labour Party,3.6923077,26.3,26.3,0,2021-09-13
+Norway,H,H,Conservative Party,6.6153846,20.4,20.4,0,2021-09-13
+Norway,Sp,Sp,Centre Party,5.0769229,13.5,13.5,0,2021-09-13
+Norway,FrP,Fr,Progress Party,7.7692308,11.6,11.6,0,2021-09-13
+Norway,SV,SV,Socialist Left Party,1.8461539,7.6,7.6,0,2021-09-13
+Norway,V,V,Liberal Party of Norway,5.7692308,4.6,4.6,0,2021-09-13
+Norway,KrF,KrF,Christian Democratic Party,5.8461537,3.8,3.8,0,2021-09-13
+Poland,PiS,PiS,Law and Justice,7.6428571,35.4,43.59,-8.19,2019-10-13
+Poland,PO,PO,Civic Platform,4.9285712,30.7,27.4,3.3,2019-10-13
+Poland,Nowa Lewica,SLD,Democratic Left Alliance,2.4074075,5.55,12.56,-7.01,2019-10-13
+Poland,PSL,PSL,Polish People's Party,6.5357141,14.4,8.55,5.85,2019-10-13
+Portugal,PS,PS,Socialist Party,4.181818,28,42.5,-14.5,2022-01-30
+Portugal,PPD/PSD,PSD,Social Democratic Party,6.909091,28.8,28.41,0.39,2022-01-30
+Portugal,CDU,CDU,Unified Democratic Coalition,1.1818181,3.2,6.66,-3.46,2019-10-06
+Portugal,BE,BE,Bloc of the Left,1.3636364,4.4,4.52,-0.12,2022-01-30
+Portugal,CDS-PP,CDS-PP,Democratic and Social Centre -- People's Party,7.6363635,2.5,1.65,0.85,2022-01-30
+Romania,PSD,PSD,Social Democratic Party,4.181818,21.96,28.9,-6.94,2020-12-06
+Romania,PNL,PNL,National Liberal Party,6.2727275,13.2,25.19,-11.99,2020-12-06
+Romania,UDMR,UDMR,Democratic Union of Hungarians in Romania,5.590909,6.33,5.74,0.59,2020-12-06
+Slovakia,Smer-SD,Smer,Direction -- Social Democracy,4.7777777,23,18.29,4.71,2020-02-29
+Slovakia,SaS,SaS,Freedom and Solidarity,6.7777777,6.3,6.22,0.08,2020-02-29
+Slovakia,KDH,KDH,Christian Democratic Movement,6.9444447,6.8,4.65,2.15,2020-02-29
+Slovakia,SNS,SNS,Slovak National Party,8.5,5.6,3.16,2.44,2020-02-29
+Slovenia,SDS,SDS,Slovenian Democratic Party,8.5,23.48,23.48,0,2022-04-22
+Slovenia,NSi,NSI,New Slovenia -- Christian People's Party,7.4285712,6.86,6.86,0,2022-04-22
+Slovenia,SD,ZL-SD,United List -- Social Democrats,3.0714285,6.69,6.69,0,2022-04-22
+Spain,PSOE,PSOE,Spanish Socialist Workers Party,3.8125,31.68,28,3.68,2019-11-10
+Spain,PP,AP-P,People's Alliance-Party,7.1875,33.06,20.81,12.25,2019-11-10
+Spain,ERC,ERC,Republican Left of Catalonia,3.4000001,1.89,3.61,-1.72,2019-11-10
+Spain,EAJ/PNV,PNV,Basque Nationalist Party,6.125,1.12,1.56,-0.44,2019-11-10
+Spain,Cca,CC,Canary Coalition,6,0.47,0.51,-0.04,2019-11-10
+Spain,BNG,BNG,Galician Nationalist Bloc,2.6875,0.62,0.5,0.12,2019-11-10
+Sweden,SAP,SAP,Social Democrats,3.7368422,30.3,30.33,-0.03,2022-09-11
+Sweden,SD,SD,Sweden Democrats,8.5263157,20.5,20.54,-0.04,2022-09-11
+Sweden,M,M,Moderate Party,7.5789475,19.1,19.1,0,2022-09-11
+Sweden,V,V,Left Party (Communists),1.5789474,6.8,6.75,0.05,2022-09-11
+Sweden,C,C,Centre Party,5.9473686,6.7,6.71,-0.01,2022-09-11
+Sweden,KD,KD,Christian Democrats,8,5.3,5.34,-0.04,2022-09-11
+Sweden,MP,MP,Greens,2.7368422,5.1,5.08,0.02,2022-09-11
+Sweden,L,FP,People's Party,6.7368422,4.6,4.61,-0.01,2022-09-11
+Switzerland,SVP/UDC,SVP-UDC,Swiss People's Party,9,27.93,25.59,2.34,2019-10-20
+Switzerland,SP/PS,SP-PS,Social Democratic Party of Switzerland,1.6666666,18.27,16.84,1.43,2019-10-20
+Switzerland,GPS/PES,Grue,Greens,1.3333334,9.78,13.2,-3.42,2019-10-20
+Switzerland,DM/LC/AdC,KK/CVP,Catholic Conservative / Christian Democratic Peoples Party,5.4666667,14.06,11.38,2.68,2019-10-20
+Switzerland,GPL/PVL,GPL-PVL,Green Liberal Party,4.5999999,7.55,7.8,-0.25,2019-10-20
+Switzerland,EVP/PEV,EVP-PEP,Protestant Peoples Party,5.6363635,1.95,2.08,-0.13,2019-10-20
+Switzerland,EDU/UDF,EDU-UDF,Federal Democratic Union of Switzerland,8.75,1.23,1,0.23,2019-10-20
+Switzerland,Lega,LdT,Ticino League,8.727273,0.55,0.75,-0.2,2019-10-20
+Turkey,AKP,AKP,Justice and Development Party,8.1428576,35.61,35.6,0.01,2023-05-14
+Turkey,CHP,SHP|CHP,Social Democratic Populist Party | Republican People's Party,3.5,25.33,25.3,0.03,2023-05-14
+Turkey,MHP,MHP,National Action Party,9.1428576,10.07,10,0.07,2023-05-14
+United Kingdom,CONS,Con,Conservatives,7.6666665,23.7,43.63,-19.93,2019-12-12
+United Kingdom,LAB,Lab,Labour,3.8095238,33.7,32.16,1.54,2019-12-12
+United Kingdom,LIBDEM,Lib,Liberals,3.8571429,12.2,11.55,0.65,2019-12-12
+United Kingdom,SNP,SNP,Scottish National Party,3.3157895,2.5,3.88,-1.38,2019-12-12
+United Kingdom,GPEW,GP,Green Party,2.05,6.4,2.7,3.7,2019-12-12
+United Kingdom,Plaid,Plaid,Plaid Cymru,3.125,0.7,0.48,0.22,2019-12-12

@@ -1,9 +1,11 @@
 ---
-title: "A few prompts, a whole project"
-subtitle: "AI-supported workflows in research"
-author: "Cornelius Erfort"
-institute: "Witten/Herdecke University · WiGe Forschungs-Kolloquium"
-date: "December 1, 2026"
+title: "AI-supported workflows in research"
+author:
+  - name: Cornelius Erfort
+    affiliations:
+      - Witten/Herdecke University · WiGe Forschungs-Kolloquium
+      - "Workshop 2 · 14:30–15:30 · Room E.001"
+date: 2026-12-01
 date-format: "MMMM D, YYYY"
 lang: en
 format:
@@ -18,245 +20,281 @@ format:
     controls: false
     progress: true
     center: false
+    include-after-body: section-progress.html
 ---
 
-## The hour
+## What is an agent? {.sec-intro}
 
-[Workshop 2 · 14:30–15:30 · Room E.001]{.kicker}
+- There is no single definition. What these systems share is a goal, tools, and several steps that change something outside the model
+- A chatbot answers one question and waits. You run the code and paste the output back
+- An agent keeps going. Here it reads the project folder, runs code, and edits files
+- A command fails, it reads the result, and it decides what to try next
 
-::: {.big}
-Five prompts take two public files to a rendered note and a repository.
-:::
-
-- [8 min]{.num} Where the work stalls, and what an agent actually does
-- [20 min]{.num} Watch one pipeline run
-- [14 min]{.num} You try a single prompt, or you steer the next one
-- [8 min]{.num} What you still judge, and one workflow to try this week
-
-::: {.small}
-The example is life expectancy and GDP per capita. Swap the files and the same hour works for a text corpus, a survey, or a folder of PDFs.
-:::
-
-::: {.notes}
-1:30. Read the big line, then the four times. Say that the finding is not the point. The chain is the point. If the room is more qualitative than the example, point at the small line.
-:::
-
-## Where does a project stall for you?
-
-[Hands. One minute. Count out loud. Do not discuss.]{.kicker}
-
-::: {.ask}
-::: {.big}
-Where does a project stall for you?
-:::
-:::
-
-- Getting and cleaning data
-- Analysis and figures
-- Writing and formatting
-- Sharing data and code
+<div class="loop">
+<div class="flowstep">Read the result</div>
+<div class="flowarrow">→</div>
+<div class="flowstep">Decide the next step</div>
+<div class="flowarrow">→</div>
+<div class="flowstep">Run code, edit a file</div>
+<div class="flowarrow">→</div>
+<div class="flowstep">Read the result</div>
+</div>
 
 ::: {.small}
-"Something else" is an answer. Remember the largest group and linger there during the demo.
+Wikipedia, "AI agent."
 :::
 
-::: {.notes}
-3:00. Read the question once, then wait. Count each hand. If two groups tie, follow the one you can show in the files. Do not explain the options.
-:::
+## From idea to publication {.sec-intro}
 
-## An agent returns files
+<div class="vflow">
+<div class="flowstep">Question <span>— decide on the research question</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Literature <span>— read and cite previous research</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Data <span>— download and join data, create own datasets</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Analysis <span>— design and perform analyses</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Figure <span>— create figures, tables</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Paper <span>— write and format the entire paper</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Review <span>— use mock referees to give feedback on the paper</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep stop">Submission</div>
+</div>
 
-- A chat window returns text you still have to place
-- An agent reads the folder, runs code, saves the files, and can check them
-- You set the question, the sources, and what "done" means
+## What are agents good at? {.sec-intro}
 
-::: {.box}
-Instruct, act, inspect, repeat. The product can change. The loop stays.
-:::
 
-::: {.notes}
-3:00. One sentence on each bullet. Resist a tour of model names. The next slide is the job.
-:::
-
-## One pipeline
-
-- [1 · Get]{.num} Download. Keep the raw files. Record the URL, the date, and the license
-- [2 · Merge]{.num} Match on declared keys. Print rows in, rows out, and keys that failed
-- [3 · Show]{.num} A script writes the figure and the table
-- [4 · Write]{.num} The note loads those files and renders
-- [5 · Share]{.num} Repository first. A data deposit prepared, and not yet published
-
-::: {.big}
-Every number in the note comes from code.
-:::
-
-::: {.notes}
-4:00. Walk the five beats with a finger on each. The big line is the rule you will enforce when the model types a percentage into the prose.
-:::
-
-## Several ways to run it
-
-::: {.columns}
-::: {.column width="50%"}
-::: {.box}
-[Editor]{.boxhead}
-
-Cursor, Copilot, Windsurf. The open folder is the context.
-:::
-:::
-::: {.column width="50%"}
-::: {.box}
-[Terminal]{.boxhead}
-
-Claude Code, Codex, Gemini CLI. Same prompts, less interface.
-:::
-:::
-:::
-
-::: {.columns}
-::: {.column width="50%"}
-::: {.box}
-[Chat, then you run it]{.boxhead}
-
-Any model writes the script. You run it and read the log.
-:::
-:::
-::: {.column width="50%"}
-::: {.box}
-[The script alone]{.boxhead}
-
-Once the files exist, rendering needs no model.
-:::
-:::
-:::
+<table class="good">
+<colgroup>
+<col style="width:28%">
+<col style="width:16%">
+<col style="width:56%">
+</colgroup>
+<thead>
+<tr><th>Area</th><th>Rating</th><th>Example</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Computation and code</td>
+<td><span class="stars g">★★★★★</span></td>
+<td>Organizing files, cleaning data, building variables, running regressions, replication, figures</td>
+</tr>
+<tr>
+<td>Structured knowledge</td>
+<td><span class="stars g">★★★★<span class="off">★</span></span></td>
+<td>Literature screening, organizing materials, codebooks, abstracts, findings, drafting methods and appendices</td>
+</tr>
+<tr>
+<td>Research design and framing</td>
+<td><span class="stars a">★★★<span class="off">★★</span></span></td>
+<td>Can help sharpen questions and propose structure and identification strategies, but the researcher must sign off</td>
+</tr>
+<tr>
+<td>Theory and contribution</td>
+<td><span class="stars r">★★<span class="off">★★★</span></span></td>
+<td>Can help summarize possible contributions, position the work, and spot logical gaps, but cannot replace expert judgment</td>
+</tr>
+<tr>
+<td>Surveys, interviews, fieldwork</td>
+<td><span class="stars r">★<span class="off">★★★★</span></span></td>
+<td>Researchers on site, building rapport</td>
+</tr>
+</tbody>
+</table>
 
 ::: {.small}
-The prompts name files and checks. They leave the product unnamed. The live run uses whichever is already on the machine.
+Shen (2026).
 :::
 
-::: {.notes}
-3:00. Point at the editor box as the one you will drive, then at the other three as full alternatives. Offer the script-alone box as the exit: the agent builds the pipeline, the pipeline does not keep the agent.
-:::
+## How much do you hand over? {.sec-intro}
 
-## The same loop, other jobs
-
-- Rebuild a figure from a published paper
-- Turn a results folder into a data note a coauthor can rerun
-- Draft a response to a reviewer with the code open beside the letter
-- Prepare the repository and the data deposit together, so the note and the files cite each other
+<div class="vflow">
+<div class="flowstep">I do the work myself</div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">The agent does routine parts <span>— fetching data and formatting tables; I design and perform analyses, write all text</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">The agent writes some of the text <span>— and does some of the tasks</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">The agent does most of the work <span>— we still write the longer prompts</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep stop">Fully automated <span>— for example Project APE; it runs largely without input or feedback from me</span></div>
+</div>
 
 ::: {.small}
-Today we run one of these, on public data, from an empty folder.
+Popescu (2026)
 :::
 
-::: {.notes}
-2:00. This slide exists so the example does not become the whole method. Pick one line if someone says their work looks nothing like a scatter plot. Then go to the prompts.
+## Storing general preferences: [SKILL.md](../.cursor/skills/research-workflow/SKILL.md) {.sec-intro}
+
+Examples:
+
+- [Journals]{.num} *Journal of Politics* and *Electoral Studies*. This prompt: an APSR short paper
+- [Figures]{.num} ggplot2, `theme_minimal`, a PDF from the script. Then open that file
+- [Data]{.num} Log the rows left out. Do not impute, invent a citation, or submit
+
+::: {.box}
+General preferences can be stored in `CLAUDE.md`, `AGENTS.md`, or [SKILL.md](../.cursor/skills/research-workflow/SKILL.md).
 :::
 
-## Five prompts
+## Claude Code, Cursor, Codex {.sec-intro}
 
-- [1]{.num} Download two public CSV files. Save them under `data/raw/`. Write the source note. Stop if a download fails
-- [2]{.num} Merge on country code and year. Write the merge log. Do not impute
-- [3]{.num} For 2019, save one scatter plot and the table behind it
-- [4]{.num} Write a Quarto note that loads those files. Render HTML
-- [5]{.num} Commit, push if a repository was named, and draft the deposit. Wait
+<table class="good fit">
+<colgroup>
+<col style="width:16%">
+<col style="width:28%">
+<col style="width:28%">
+<col style="width:28%">
+</colgroup>
+<thead>
+<tr><th></th><th>Claude Code</th><th>Cursor</th><th>Codex</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Maker</td>
+<td>Anthropic</td>
+<td>Anysphere (SpaceX)</td>
+<td>OpenAI</td>
+</tr>
+<tr>
+<td>Runs in</td>
+<td>A desktop app, or the terminal</td>
+<td>The editor</td>
+<td>The cloud, a terminal, or an editor</td>
+</tr>
+<tr>
+<td>Models</td>
+<td>Claude only</td>
+<td>Several, including Claude and GPT</td>
+<td>OpenAI only</td>
+</tr>
+<tr>
+<td>Best at</td>
+<td>Long jobs across many files</td>
+<td>Day-to-day editing, with you in the file</td>
+<td>Several tasks at once, in the cloud</td>
+</tr>
+<tr>
+<td>Main plans</td>
+<td>Pro $20, Max $100</td>
+<td>Premium $30, Ultra $200</td>
+<td>Plus $20, Pro from $100</td>
+</tr>
+</tbody>
+</table>
+
+## Demonstration: Cursor {.sec-demo}
+
+::: {.prompt}
+Take this from the research idea to a finished short paper. Do the work. Ask only if a download fails or a choice is not written here. Do not invent a file, a row, a number, or a citation.
+
+\[Idea\]
+
+- Download every file the analysis needs. Save the raw files and do not edit them. Record the URL and the date.
+- Perform every analysis the question requires. Log rows left out. Do not impute.
+- Write the paper to the standard of an APSR short paper.
+- Create a LaTeX document that includes every figure and every table.
+- Compile the PDF and check that the layout works.
+- Then stop. Do not submit.
+:::
+
+
+## From idea to publication {.sec-demo}
+
+<div class="vflow">
+<div class="flowstep">Question <span>— decide on the research question</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Literature <span>— read and cite previous research</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Data <span>— download and join data, create own datasets</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Analysis <span>— design and perform analyses</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Figure <span>— create figures, tables</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Paper <span>— write and format the entire paper</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep">Review <span>— use mock referees to give feedback on the paper</span></div>
+<div class="flowarrow down">↓</div>
+<div class="flowstep stop">Submission</div>
+</div>
+
+## Limits {.sec-discussion}
+
+<div class="points">
+
+<div class="point">
+<b>Agents weren't built for research</b>
+<span>The tools are built to ship code</span>
+</div>
+
+<div class="point">
+<b>Using agents means less practice</b>
+</div>
+
+<div class="point">
+<b>We need to verify code and outputs</b>
+<span>We are responsible for the code and the text</span>
+</div>
+
+</div>
+
+## What else can go wrong {.sec-discussion}
+
+<div class="points cols">
+
+<div class="point"><b>Data hallucination</b></div>
+<div class="point"><b>Reference hallucination</b></div>
+<div class="point"><b>Wrong citation claim</b></div>
+<div class="point"><b>And other failures</b></div>
+
+</div>
+
+## Data protection {.sec-discussion}
+
+<div class="points">
+
+<div class="point"><b>An agent might accidentally publish data</b></div>
+<div class="point"><b>An agent sometimes shouldn't have access to certain data</b></div>
+<div class="point"><b>We can work with mock data</b></div>
+
+</div>
+
+## Discussion {.sec-discussion}
+
+<div class="points">
+
+<div class="point"><b>Do agents make research better, or only faster?</b></div>
+<div class="point"><b>Which tasks should we refuse to hand over, so that we still learn them?</b></div>
+<div class="point"><b>What effects do agents have on the review process?</b></div>
+<div class="point"><b>Do we need to disclose the use?</b></div>
+
+</div>
+
+
+## References
 
 ::: {.small}
-Full text is in `prompts/pipeline.md`. Life expectancy and GDP per capita, from Our World in Data.
+COPE. 2023. "Authorship and AI tools." 13 February. <https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools>
+
+Hosseini, Mohammad, Maya Murad, and David B. Resnik. 2026. "Benefits and Risks of Using AI Agents in Research." *Hastings Center Report* 56 (1): 13–17. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12872602/>
+
+Luo, Ziming, Atoosa Kasirzadeh, and Nihar B. Shah. 2026. "The More You Automate, the Less You See: Hidden Pitfalls of Autonomous AI Scientists." *Proceedings of the National Academy of Sciences*. <https://www.pnas.org/doi/10.1073/pnas.2610214123>
+
+Popescu, Bogdan G. 2026. "Agentic AI for Social Science Research." Lecture 1. Tec de Monterrey. <https://bgpopescu.net/teaching/agentic/lecture1.html>
+
+Resnik, David B., and Mohammad Hosseini. 2025. "Disclosing Artificial Intelligence Use in Scientific Research and Publication: When Should Disclosure Be Mandatory, Optional, or Unnecessary?" *Accountability in Research*. 24 March. <https://doi.org/10.1080/08989621.2025.2481949>
+
+Sachdeva, Pratik, and Tom van Nuenen. *Agentic AI for Research Workflows.* D-Lab, UC Berkeley. <https://github.com/dlab-berkeley/Agentic-AI-Research-Workflows>
+
+Shen, Minghong. 2026. "Say It, Done: AI Agents in Social Science Research." 22 July. <https://www.socimh.com/slides/ai-agents-en.html>
+
+Social Catalyst Lab. "Can we automate policy evaluation?" <https://ape.socialcatalystlab.org>
+
+Wegmann, David, Ahrabhi Kathirgamalingam, Yuru Li, and Paul Pressmann. 2026. "How to Use AI Coding Agents with Sensitive Research Data: The Midas Workflow." GESIS Methods Hub. 5 November. <https://methodshub.gesis.org/library/tutorials/agents-for-css-tutorial/1/>
+
+Wikipedia. "AI agent." <https://en.wikipedia.org/wiki/AI_agent>
 :::
 
-::: {.notes}
-4:00. Do not read every word. Read the verb of each prompt. Say the sources out loud so the room can judge them: public, small, no account. The figure is descriptive. Say that before anyone asks about causality.
-:::
-
-## While it runs
-
-[Leave this slide up for the live run.]{.kicker}
-
-- Raw files stay untouched
-- The merge prints rows in, rows out, and five unmatched keys
-- The figure is a file, and the note embeds that file
-- You can open every number
-- Nothing is uploaded until the room has looked
-
-::: {.box}
-If it invents a column or a tidy story, stop and ask it to show the file.
-:::
-
-::: {.notes}
-20:00. Run prompts 1 to 4 from an empty folder. Narrate the log, not the model's prose. When the merge count appears, ask one person whether they believe it, and open the file. Before prompt 5, ask the room: publish, or wait? Then run the prompt, which waits. If the network fails, open the finished backup and say so.
-:::
-
-## Where should it stop and wait?
-
-[Pairs. Ninety seconds. Then two voices.]{.kicker}
-
-::: {.ask}
-::: {.big}
-Where should the agent stop and wait?
-:::
-:::
-
-- Choosing the question and the claim
-- Private or unpublished material
-- Uploading, sending, or submitting
-- A result you have not opened
-
-::: {.notes}
-4:00. Let them talk to a neighbor. Take two answers, no more. If someone says "the statistics," agree that checking the specification is their job, and that writing the table to disk can still be the agent's job.
-:::
-
-## You try one prompt
-
-::: {.columns}
-::: {.column width="33%"}
-::: {.box}
-[No laptop]{.boxhead}
-
-Watch the checks. Name one thing you would reject.
-:::
-:::
-::: {.column width="33%"}
-::: {.box}
-[Any chat]{.boxhead}
-
-Paste prompt 3. Read the code before you would run it.
-:::
-:::
-::: {.column width="33%"}
-::: {.box}
-[An agent]{.boxhead}
-
-Run prompt 4 in the practice folder. Open the HTML.
-:::
-:::
-:::
-
-::: {.big}
-Success is a file you can open.
-:::
-
-::: {.notes}
-14:00. If almost nobody has a laptop ready, skip the columns. Ask the room for one change ("restrict it to Europe", "add the year 2000") and run that as the next prompt. Walk the room only if people are actually typing. Help the person who is stuck on a login, then leave them.
-:::
-
-## What you still do
-
-- Say what the question is, and what would count as a failure
-- Open the figure, the merge log, and one surprising number
-- Decide what leaves the machine
-- Sign the work
-
-::: {.ask}
-::: {.big}
-The first thing I would hand over is ______.
-:::
-:::
-
-::: {.small}
-One sentence to your neighbor. Two of them, out loud, if we have a minute.
-:::
-
-::: {.notes}
-6:00. Four bullets, then the blank. Do not collect a list of tools. End on a workflow from their project. Stop at 15:30 even if the last sentence is unfinished. Point them at the repository for the prompts.
-:::

@@ -1,0 +1,84 @@
+---
+title: "Where experts place parties, and how large they were"
+subtitle: "A descriptive comparison of the 2024 Chapel Hill Expert Survey and ParlGov"
+author: "Cornelius Erfort"
+date: "December 1, 2026"
+date-format: "MMMM D, YYYY"
+bibliography: references.bib
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+    toc: true
+    number-sections: true
+    max-width: 760px
+---
+
+```{r}
+#| include: false
+library(dplyr)
+library(readr)
+counts <- read_csv("output/counts.csv", show_col_types = FALSE)
+table <- read_csv("output/table.csv", show_col_types = FALSE)
+correlation <- cor(table$lrgen, table$vote_share)
+cons <- table %>% filter(country == "United Kingdom", party == "CONS")
+papers <- read_csv("review/papers.csv", show_col_types = FALSE)
+claims <- read_csv("review/claims.csv", show_col_types = FALSE)
+n_kept <- sum(claims$status == "opened")
+n_refused <- sum(claims$status == "refused")
+raw <- read_csv("data/raw/CHES_2024_final_v2.csv", show_col_types = FALSE)
+cons_year <- raw %>%
+  filter(party == "CONS", abs(vote - cons$ches_vote) < 0.05) %>%
+  distinct(electionyear)
+refused <- claims %>% filter(status == "refused")
+```
+
+## Abstract {.unnumbered}
+
+The 2024 Chapel Hill Expert Survey places `r counts$n_ches` European parties on a general left-right scale [@rovny2025]. ParlGov records parliamentary election results [@doering2024]. This note keeps the `r counts$n_matched` parties that have a Chapel Hill identifier in ParlGov, a left-right score, and a parliamentary election on or after 1 January 2019. It leaves out `r counts$n_unmatched`. Across the parties that remain, expert left-right and the ParlGov vote share have a correlation of `r round(correlation, 2)`. The figure is descriptive. It is not an effect of position on votes. The two vote columns often belong to different elections: ParlGov's file ends on `r counts$latest_election`, and the Chapel Hill file records election year `r cons_year$electionyear` beside the British Conservatives.
+
+## Question
+
+Where do experts place these parties, and what parliamentary vote share can be attached to that placement? The answer is a description of one merged table. A mock review of an earlier draft asked for a sentence in which left-right explained the vote. That sentence is not in this paper. The review is in `mock-review.md`.
+
+## Data
+
+Both files were downloaded on 18 November 2026 and were not edited. The Chapel Hill file is the 2024 party means. The ParlGov files are the party list and the election list from the 2024 release. URLs and citations are in `data/SOURCES.md`.
+
+The merge uses the Chapel Hill party identifier and the ParlGov `chess` column. It keeps parliamentary elections only, and the latest such election for each ParlGov party. Where one Chapel Hill identifier matches several ParlGov parties (`r counts$n_ambiguous` identifiers), the script keeps the row that has a vote share, then the latest election, then the higher share. A party stays in the figure only when it has a left-right score (`lrgen`) and a ParlGov vote share, and only when the election is on or after 1 January 2019. Missing values are not imputed.
+
+Of `r counts$n_ches` Chapel Hill parties, `r counts$n_matched` remain, in `r counts$n_countries` countries. The merge log in `data/MERGE.md` records the rule and five of the `r counts$n_unmatched` parties left out. The figure is written by `scripts/build.R` to `output/figure.png`. This manuscript does not redraw it.
+
+## Result
+
+![Expert left-right and the latest ParlGov vote share. Labels mark parties at or above 30 percent. The image is the file the script wrote.](output/figure.png)
+
+The correlation of `r round(correlation, 2)` describes this set of parties. Parties at the right of the scale are not, on this evidence, larger or smaller by virtue of that placement.
+
+The vote columns disagree for a prior reason. For `r counts$n_vote_gap` parties the Chapel Hill vote and the ParlGov vote differ by more than two points. The figure uses the ParlGov share. The British Conservatives are one case. ParlGov has them at `r sprintf("%.1f", cons$vote_share)` percent on `r cons$election_date`. The Chapel Hill file has `r sprintf("%.1f", cons$ches_vote)` percent, with election year `r cons_year$electionyear`. The survey itself was fielded between October and December 2024 [@rovny2025]. The two numbers are left side by side. They are not averaged.
+
+## Literature
+
+The bibliography contains the five records named in the prompt and no others. `r n_kept` claims have a locator on a page that was opened. `r n_refused` sentences were drafted and refused. The search log is `review/SEARCH.md`. This is not a systematic review.
+
+Rovny et al. introduce the 2024 placements of party leadership and point the remaining survey details, including supplemental variables, to the codebook [@rovny2025]. That codebook was not opened. Jolly et al. describe vote share and seat share as auxiliary variables added when the trend file is compiled, not as the expert placements [@jolly2022]. Hooghe et al. compare the 2002 and 2006 placements with manifesto codes and with other expert surveys, and they find that experts judge large parties more reliably [@hooghe2010]. Marks et al. compare expert surveys, manifestos, an election survey, and an elite survey as measures of position on European integration. They treat none of the four as a gold standard [@marks2007]. Their result is about agreement among measures of position. It is not a result about the scatter in this note.
+
+```{r}
+#| echo: false
+#| message: false
+knitr::kable(
+  refused %>% transmute(Refused = claim, Why = locator),
+  caption = "Sentences kept in the claim file and left out of the paper."
+)
+```
+
+## What was revised, and what was not submitted
+
+The mock review kept the demand to call the figure descriptive, and to name the two elections behind the Conservative row. It discarded the claim that experts estimated the Conservative vote, and the claim that the correlation confirms Marks et al. Both discarded sentences remain in `review/claims.csv`, so the cut is visible.
+
+A deposit record is in `deposit/`. Its status is draft. The paper was not uploaded and not submitted.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

@@ -1,0 +1,19 @@
+{
+  "title": "Where experts place parties, and how large they were",
+  "year": 2026,
+  "authors": ["Cornelius Erfort"],
+  "description": "Workshop files. Chapel Hill Expert Survey 2024 party means merged to ParlGov parliamentary results. Descriptive note, figure, and the merge log. Not published.",
+  "sources": [
+    {
+      "name": "Chapel Hill Expert Survey 2024",
+      "url": "https://www.chesdata.eu/ches-europe/",
+      "doi": "10.1016/j.electstud.2025.102981"
+    },
+    {
+      "name": "ParlGov release 2024",
+      "url": "https://www.parlgov.org",
+      "doi": "10.7910/dvn/2vz5zc"
+    }
+  ],
+  "status": "draft"
+}
