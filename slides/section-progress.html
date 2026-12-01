@@ -1,0 +1,58 @@
+<template id="section-progress-template">
+  <div class="section-progress" aria-hidden="true">
+    <div class="sp" data-sec="intro"><span>Intro</span><i><b></b></i></div>
+    <div class="sp" data-sec="demo"><span>Demo</span><i><b></b></i></div>
+    <div class="sp" data-sec="discussion"><span>Discussion</span><i><b></b></i></div>
+  </div>
+</template>
+<script>
+(function () {
+  var order = ["intro", "demo", "discussion"];
+
+  function sectionOf(slide) {
+    for (var i = 0; i < order.length; i++) {
+      if (slide.classList.contains("sec-" + order[i])) return order[i];
+    }
+    return null;
+  }
+
+  function install() {
+    var template = document.getElementById("section-progress-template");
+    if (!template || !window.Reveal) return;
+    var slides = Reveal.getSlides();
+    var groups = {};
+    order.forEach(function (id) { groups[id] = []; });
+    slides.forEach(function (slide) {
+      var id = sectionOf(slide);
+      if (id) groups[id].push(slide);
+    });
+    slides.forEach(function (slide) {
+      var id = sectionOf(slide);
+      if (!id || slide.querySelector(".section-progress")) return;
+      var bar = template.content.firstElementChild.cloneNode(true);
+      var at = order.indexOf(id);
+      var idx = groups[id].indexOf(slide);
+      var pct = ((idx + 1) / groups[id].length) * 100;
+      bar.querySelectorAll(".sp").forEach(function (el) {
+        var sid = el.getAttribute("data-sec");
+        var i = order.indexOf(sid);
+        el.classList.toggle("on", sid === id);
+        el.classList.toggle("done", i < at);
+        el.querySelector("b").style.width = (sid === id ? pct : i < at ? 100 : 0) + "%";
+      });
+      slide.insertBefore(bar, slide.firstChild);
+    });
+  }
+
+  function start() {
+    if (!window.Reveal || !Reveal.on) {
+      setTimeout(start, 30);
+      return;
+    }
+    Reveal.on("ready", install);
+    if (Reveal.isReady && Reveal.isReady()) install();
+  }
+
+  start();
+})();
+</script>

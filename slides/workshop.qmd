@@ -185,6 +185,10 @@ General preferences can be stored in `CLAUDE.md`, `AGENTS.md`, or [SKILL.md](../
 </tbody>
 </table>
 
+::: {.small}
+It comes down to how you like to work, and to the price.
+:::
+
 ## Demonstration: Cursor {.sec-demo}
 
 ::: {.prompt}
@@ -200,6 +204,26 @@ Take this from the research idea to a finished short paper. Do the work. Ask onl
 - Then stop. Do not submit.
 :::
 
+## Three projects for that prompt {.sec-demo}
+
+<div class="points">
+
+<div class="point">
+<b>Party position and the latest vote</b>
+<span>Regression with country fixed effects. CHES 2024 and ParlGov, already in the folder.</span>
+</div>
+
+<div class="point">
+<b>Income and life expectancy</b>
+<span>Country and year fixed effects. Our World in Data.</span>
+</div>
+
+<div class="point">
+<b>Minimum wages and teen employment</b>
+<span>Difference-in-differences, staggered adoption. County panel, 2003–2007, from Callaway and Sant'Anna (2021).</span>
+</div>
+
+</div>
 
 ## From idea to publication {.sec-demo}
 
@@ -232,6 +256,7 @@ Take this from the research idea to a finished short paper. Do the work. Ask onl
 
 <div class="point">
 <b>Using agents means less practice</b>
+<span>Specifying the model and reading the output are the skills that fade.</span>
 </div>
 
 <div class="point">
@@ -243,12 +268,22 @@ Take this from the research idea to a finished short paper. Do the work. Ask onl
 
 ## What else can go wrong {.sec-discussion}
 
-<div class="points cols">
+<div class="points">
 
-<div class="point"><b>Data hallucination</b></div>
-<div class="point"><b>Reference hallucination</b></div>
-<div class="point"><b>Wrong citation claim</b></div>
-<div class="point"><b>And other failures</b></div>
+<div class="point">
+<b>Data hallucination</b>
+<span>A number that is not in the file.</span>
+</div>
+
+<div class="point">
+<b>Reference hallucination</b>
+<span>A paper that does not exist.</span>
+</div>
+
+<div class="point">
+<b>Wrong citation claim</b>
+<span>A real paper, used for a claim it does not make.</span>
+</div>
 
 </div>
 
@@ -267,7 +302,7 @@ Take this from the research idea to a finished short paper. Do the work. Ask onl
 <div class="points">
 
 <div class="point"><b>Do agents make research better, or only faster?</b></div>
-<div class="point"><b>Which tasks should we refuse to hand over, so that we still learn them?</b></div>
+<div class="point"><b>Should we still do some of the work by hand, on principle?</b></div>
 <div class="point"><b>What effects do agents have on the review process?</b></div>
 <div class="point"><b>Do we need to disclose the use?</b></div>
 
@@ -277,6 +312,8 @@ Take this from the research idea to a finished short paper. Do the work. Ask onl
 ## References
 
 ::: {.small}
+Callaway, Brantly, and Pedro H. C. Sant'Anna. 2021. "Difference-in-Differences with Multiple Time Periods." *Journal of Econometrics* 225 (2): 200–230. <https://doi.org/10.1016/j.jeconom.2020.12.001>
+
 COPE. 2023. "Authorship and AI tools." 13 February. <https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools>
 
 Hosseini, Mohammad, Maya Murad, and David B. Resnik. 2026. "Benefits and Risks of Using AI Agents in Research." *Hastings Center Report* 56 (1): 13–17. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12872602/>

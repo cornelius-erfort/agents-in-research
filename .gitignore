@@ -2,4 +2,3 @@
 *.webloc
 slides/.quarto/
 slides/*_files/
-slides/*.html
